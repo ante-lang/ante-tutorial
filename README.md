@@ -9,6 +9,7 @@ See the [table of contents](./table-of-contents.md) for a list of chapters.
 - Teach the full stack. Learning Ante is not just learning the language, it also requires learning
   how to use `ante-ls`, create projects, add dependencies, find documentation, etc.
 - Examples. Constant code examples teach by example and prevent eyes from glazing over large walls of text.
+- No AI. AI-written prose is awful to read and would ruin a tutorial that is meant to be easily understood.
 
 ## Contributing
 
