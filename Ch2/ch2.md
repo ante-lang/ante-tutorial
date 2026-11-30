@@ -1,6 +1,6 @@
 # Chapter 2: Basics
 
-### How code is organized and read
+## How code is organized and read
 
 Programming is the process of writing code (text in a programming language) which instructs a
 computer to do certain actions. We usually call the result a program, and running the program
@@ -60,7 +60,7 @@ Recap: each program in Ante is organized into one or more _modules_ (files) whic
 of something called _definitions_. One special definition is called _main_, which is where
 the computer starts running our program. The bodies of a definition are executed from top to bottom.
 
-### Everyone's favorite: math!
+## Everyone's favorite: math!
 
 Let's start editing `main.an` and make our program do something else!
 Quick! What's the easiest thing you can think of? Ok, I can't hear you very
@@ -100,7 +100,7 @@ remainder, it is `-2` because we can put one `3` evenly into `-5` but then get `
 doesn't divide evenly. This difference comes up rarely but generally modulus is the more useful
 of the two since you know the result will always be `0`, `1`, or `2` when doing `n % 3` for some `n`.
 
-### Math lied to us (bit sizes, overflows)
+## Math lied to us (bit sizes, overflows)
 
 Let's try some more math!
 What is `1000 * 1000`: `1000000`!
@@ -146,11 +146,11 @@ numbers larger than this. If you do, there are ways (look up "arbitrarily sized 
 "arbitrarily sized arithmetic"), but the tradeoff for these is that calculations take up
 more space and are slower to execute.
 
-### Variables
+## Variables
 
 WIP
 
-### Functions
+## Functions
 
 WIP
 
