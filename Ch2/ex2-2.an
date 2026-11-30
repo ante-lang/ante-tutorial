@@ -1,0 +1,3 @@
+main () =
+    print_to_stdout do
+    println (423 * 57 + 31176 - 5342 * 4)

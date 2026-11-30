@@ -3,8 +3,9 @@
   - [ ] Required tooling and setup
 
 2. Basics
-  - [ ] How code is organized and read
-  - [ ] Everyone's favorite: math!
+  - [x] How code is organized and read
+  - [x] Everyone's favorite: math!
+  - [x] Math lied to us (bit sizes, overflows)
   - [ ] Variables
   - [ ] Functions
   - [ ] Finding existing functions - documentation!
