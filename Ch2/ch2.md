@@ -1,6 +1,6 @@
 # Chapter 2: Basics
 
-### How code is organized and read
+## How code is organized and read
 
 Programming is the process of writing code (text in a programming language) which instructs a
 computer to do certain actions. We usually call the result a program, and running the program
@@ -60,7 +60,7 @@ Recap: each program in Ante is organized into one or more _modules_ (files) whic
 of something called _definitions_. One special definition is called _main_, which is where
 the computer starts running our program. The bodies of a definition are executed from top to bottom.
 
-### Everyone's favorite: math!
+## Everyone's favorite: math!
 
 Let's start editing `main.an` and make our program do something else!
 Quick! What's the easiest thing you can think of? Ok, I can't hear you very
@@ -99,7 +99,7 @@ remainder, it is `-2` because we can put one `3` evenly into `-5` but then get `
 doesn't divide evenly. This difference comes up rarely but generally modulus is the more useful
 of the two since you know the result will always be `0`, `1`, or `2` when doing `n % 3` for some `n`.
 
-### Comparisons and booleans
+## Comparisons and booleans
 
 In addition to the basic arithmetic operators, there are also comparison operators: less-than (`<`),
 greater-than (`>`), less-than or equal (`<=`), greater-than or equal (`>=`), is-equal-to (`==`), and
@@ -131,7 +131,7 @@ Here's the whole precedence table of every operator so far, from highest precede
 Most comparison operators have the same precedence, but `and` has higher precedence than `or` so
 `a and b or c and d` parses as `(a and b) or (c and d)`.
 
-### Math lied to us (bit sizes, overflows)
+## Math lied to us (bit sizes, overflows)
 
 Let's try some more math!
 What is `1000 * 1000`: `1000000`! We can also use underscores as separators, so that is `1_000_000`, one
@@ -230,7 +230,7 @@ In spite of this, floats are still useful for many applications (do you care if 
 angle is `0.0000000001` off?), but if you need exactness (e.g. you're working in the financial industry),
 it is best to avoid them when possible.
 
-### Variables
+## Variables
 
 Although we can keep cramming our expressions onto one line, this quickly gets unwieldy.
 We can break this up by defining _variables_ equal to the result of some expression.
@@ -296,7 +296,7 @@ the name `fourty_two` wasn't found "in scope." This means `fourty_two` wasn't de
 That makes sense, since we didn't define it after all. If we add a `fourty_two = 42` line before the
 `println`, the error goes away and it prints `42` as expected.
 
-### Functions and the unit value
+## Functions
 
 We've gone over _integers_, _booleans_, and _floats_ so far, and the next data type to introduce
 is _functions_. These things are so important they named a whole paradigm after them: _functional
@@ -401,7 +401,7 @@ executed yet. This is to make organizing code easier. Languages which do not do 
 users to forward-declare names they want to use ahead of time, but this isn't necessary
 in Ante.
 
-### The unit value
+## The unit value
 
 What is the `()` after `main`? This is called the unit value. Since all functions must have
 at least one argument, it is convention to use this value when we want to define a function
@@ -415,7 +415,7 @@ calling one. For example, if we wanted to call `main`, we'd write `main ()`. It'
 useful to call `main` itself, but there'll be other functions later on whose argument is the
 unit value.
 
-### Finding existing functions - libraries and the prelude!
+## Finding existing functions - libraries and the prelude!
 
 "These function things are cool and all, but I feel like I'm starting from nothing over
 here, do I gotta do everything myself?" - I hear you asking.
