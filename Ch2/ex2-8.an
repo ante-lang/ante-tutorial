@@ -1,0 +1,13 @@
+main () =
+    // We want the entire `total_seconds` call to be an argument to `println`
+    // so we need to surround it with parenthesis.
+    println (total_seconds 0 1 5)
+
+    // Calls `total_seconds 1 5 7`
+    result2 = total_seconds 1 (3 + 2) (10 - 3)
+    println result
+
+/// Returns hours*60*60 + minutes*60 + seconds
+total_seconds hours minutes seconds =
+    total_minutes = hours * 60 + minutes
+    total_minutes * 60 + seconds

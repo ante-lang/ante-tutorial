@@ -1,0 +1,4 @@
+main () =
+    seven = 7
+    one_hundred = seven * 10 + 30
+    println (one_hundred - seven == 93)

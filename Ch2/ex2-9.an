@@ -1,0 +1,6 @@
+main () =
+    println (total_seconds 0 1 5)
+
+    total_seconds hours minutes seconds =
+        total_minutes = hours * 60 + minutes
+        total_minutes * 60 + seconds

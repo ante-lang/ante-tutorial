@@ -5,10 +5,13 @@
 2. Basics
   - [x] How code is organized and read
   - [x] Everyone's favorite: math!
+  - [x] Comparisons and booleans
   - [x] Math lied to us (bit sizes, overflows)
-  - [ ] Variables
-  - [ ] Functions
-  - [ ] Finding existing functions - documentation!
+  - [x] Floats
+  - [x] Variables
+  - [x] Functions
+  - [x] The unit value
+  - [x] Finding existing functions - libraries and the prelude!
 
 3. Control-Flow
   - [ ] If

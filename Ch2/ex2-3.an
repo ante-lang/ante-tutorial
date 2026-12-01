@@ -1,3 +1,2 @@
 main () =
-    print_to_stdout do
-    println (123456789 * 987654321)
+    println (123_456_789 * 987_654_321)
