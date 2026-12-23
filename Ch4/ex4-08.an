@@ -1,0 +1,6 @@
+main () =
+    result = loop (x = 5) ->
+        if x == 1 then 1
+        else x * recur (x - 1)
+
+    assert_eq result 120

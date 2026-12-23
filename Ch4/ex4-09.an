@@ -1,0 +1,8 @@
+main () =
+    x = 5
+    result = loop x ->
+        if x == 1 then 1
+        else x * recur (x - 1)
+
+    assert_eq result 120
+    assert_eq x 5

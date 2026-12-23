@@ -1,0 +1,29 @@
+shared type Expr =
+    | Var String
+    | Int I32
+    | Add Expr Expr
+    | Mul Expr Expr
+
+main () =
+    expr = Expr.Add (Mul (Int 1) (Var "foo")) (Int 0)
+    _ = simplify expr
+
+simplify (expr: Expr) =
+    match expr
+    // Remove `+ 0` and keep simplifying the rest
+    | Add e (Int 0)
+    | Add (Int 0) e -> simplify e
+
+    // Still need to cover the remainder of Adds without a `+0`!
+    | Add l r -> Add (simplify l) (simplify r)
+
+    // Remove `* 1` and keep simplifying the rest
+    | Mul e (Int 1)
+    | Mul (Int 1) e -> simplify e
+
+    // Cover the remainder of multiplications that don't have a `*1`!
+    | Mul l r -> Mul (simplify l) (simplify r)
+
+    // And the remaining base cases leave `expr` unchanged
+    | Var _ -> expr
+    | Int _ -> expr

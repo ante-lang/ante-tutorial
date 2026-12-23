@@ -1,6 +1,6 @@
 1. Introduction
-  - [ ] What is Ante? What is this tutorial? Where am I? Who are you people?
-  - [ ] Required tooling and setup
+  - [x] What is Ante?
+  - [x] Required tooling and setup
 
 2. Basics
   - [x] How code is organized and read
@@ -10,16 +10,11 @@
   - [x] Floats
   - [x] Variables
   - [x] Functions
+  - [x] Declaration order
   - [x] The unit value
   - [x] Finding existing functions - libraries and the prelude!
 
-3. Control-Flow
-  - [ ] If
-  - [ ] Recursion
-  - [ ] Loops
-  - [ ] Pattern matching - oh, and patterns, I guess
-
-4. Types
+3. Types
   - [ ] What are these "type" things?
   - [ ] Type annotations
   - [ ] Type variables? How generic.
@@ -28,6 +23,15 @@
   - [ ] Types that can be one of several things
   - [ ] Aliases
   - [ ] Kinds
+
+4. Control-Flow
+  - [x] If
+  - [x] Recursion (recursion.. recursion..)
+  - [x] Loop and recur
+  - [x] While loops
+  - [x] For loops
+  - [x] Pattern matching
+  - [x] Is
 
 5. Modules
   - [ ] Modules are files

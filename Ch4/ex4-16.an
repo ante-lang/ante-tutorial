@@ -1,0 +1,12 @@
+shared type Expr =
+    | Var String
+    | Int I32
+    | Add Expr Expr
+    | Mul Expr Expr
+
+is_zero expr =
+    expr is Int 0
+
+is_small expr =
+    // `x` is in scope in any subsequent `and` clauses we write
+    expr is Int x and x < 10

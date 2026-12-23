@@ -300,7 +300,7 @@ That makes sense, since we didn't define it after all. If we add a `fourty_two =
 
 We've gone over _integers_, _booleans_, and _floats_ so far, and the next data type to introduce
 is _functions_. These things are so important they named a whole paradigm after them: _functional
-programming_. You can imagine Ante, as a functional language, these are pretty important. Well,
+programming_. You can imagine in Ante, as a functional language, these are pretty important. Well,
 they're important in all languages, and functional programming is about more than just functions,
 etc., etc., enough pedentry, what are functions?
 
@@ -400,6 +400,15 @@ can collect all the names that are defined at top-level since nothing is actuall
 executed yet. This is to make organizing code easier. Languages which do not do this require
 users to forward-declare names they want to use ahead of time, but this isn't necessary
 in Ante.
+
+## Declaration order
+
+We can declare functions in any order we want, but convention says we should declare them
+in a _top-down order_. In a top-down order, the entry-point function to the program or
+some algorithm is usually at the very top of a module, and any helper functions that it
+uses are below it. When declared this way, a programmer is able to find the general
+architecture of a module more easily without needing to skip past many small but
+unrelated helper functions first.
 
 ## The unit value
 

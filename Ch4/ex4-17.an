@@ -1,0 +1,9 @@
+shared type Expr =
+    | Var String
+    | Int I32
+    | Add Expr Expr
+    | Mul Expr Expr
+
+print_var expr =
+    if expr is Var name then
+        println name

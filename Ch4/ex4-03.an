@@ -1,0 +1,5 @@
+main () =
+    result = if 1 != 2 then
+        println "1 is not equal to 2"
+
+    println result

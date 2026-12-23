@@ -1,0 +1,7 @@
+main () =
+    // You can get creative with the formatting too
+    result = if 3 > 2
+        then "3 is indeed greater than 2"
+        else "I must have failed math"
+
+    println result

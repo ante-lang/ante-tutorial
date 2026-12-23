@@ -1,0 +1,5 @@
+main () =
+    match 3
+    | 1 -> println "3 is 1"
+    | 4 -> println "3 is 4"
+    | x -> println "actually, 3 is ${x}"

@@ -1,0 +1,5 @@
+main () =
+    if 3 > 2 then
+        println "3 is indeed greater than 2"
+    else
+        println "I must have failed math"

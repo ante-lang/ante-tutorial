@@ -1,0 +1,10 @@
+main () =
+    // Match expressions return the value of the matched branch
+    result = match Some 42
+        | Some 3 -> 100
+        | None -> 200
+        | Some 42 -> 300
+        // `other` here matches any argument of `Some`
+        | Some other -> other
+
+    assert_eq result 300

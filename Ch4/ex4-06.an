@@ -1,0 +1,5 @@
+main () = assert_eq 13 (fib 7)
+
+fib x =
+    if x <= 1 then x
+    else fib (x - 1) + fib (x - 2)

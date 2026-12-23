@@ -1,0 +1,7 @@
+main () =
+    countdown 3
+
+countdown x =
+    if x > 0 then
+        print "${x} "
+        countdown (x - 1)

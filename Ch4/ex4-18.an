@@ -1,0 +1,7 @@
+main () =
+    // `Vec`s and other mutable collections are covered in chapter 12
+    print_backwards (Vec.of [4, 5, 6])
+
+print_backwards (var numbers: Vec I32) =
+    while pop numbers is Some elem do
+        println elem
