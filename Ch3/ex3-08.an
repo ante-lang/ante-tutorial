@@ -1,0 +1,5 @@
+type Age = n: U32
+
+/// Create a new Age one greater than the previous
+birthday (age: Age) =
+    Age (age.n + 1)

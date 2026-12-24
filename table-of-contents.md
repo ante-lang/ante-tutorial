@@ -15,14 +15,16 @@
   - [x] Finding existing functions - libraries and the prelude!
 
 3. Types
-  - [ ] What are these "type" things?
-  - [ ] Type annotations
-  - [ ] Type variables? How generic.
-  - [ ] You can make your own!
-  - [ ] Types with multiple things
-  - [ ] Types that can be one of several things
-  - [ ] Aliases
-  - [ ] Kinds
+  - [x] What are these "type" things?
+  - [x] Primitive types
+  - [x] Type annotations
+  - [x] You can make your own!
+  - [x] Types with multiple things
+  - [x] Types that can be one of several things
+  - [x] Aliases
+  - [x] Type variables? How generic.
+  - [x] Generic type definitions
+  - [x] Kinds
 
 4. Control-Flow
   - [x] If
@@ -37,6 +39,7 @@
   - [ ] Modules are files
   - [ ] Imports are links
   - [ ] Exports
+  - [ ] Visibility modifiers
   - [ ] Libraries
 
 6. Error Handling
@@ -57,7 +60,7 @@
   - [ ] Stream combinators
 
 9. Implicits
-  - [ ] This chapter is
+  - [ ] This chapter is (implicit)
   - [ ] Traits
   - [ ] Common traits
 

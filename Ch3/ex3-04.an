@@ -1,0 +1,21 @@
+type Person =
+    // name and age are called "fields" of this type
+    name: String
+    age: U8
+
+main () =
+    // We can construct values of a type by calling its
+    // name as a function. Each argument must be given in order:
+    bob = Person "Bob" 42
+
+    // Alternatively, we can use "named constructor" syntax to
+    // specify arguments by name in any order:
+    alice = Person with name = "Alice", age = 96
+
+    tejas = Person with
+        name = "Tejas"  // No comma separator if indentation is used
+        age = 25
+
+    // We can access each field with `.`:
+    assert_eq alice.name "Alice"
+    assert_eq (bob.age + tejas.age) 67

@@ -1,0 +1,11 @@
+type Age = U32
+
+/// We could also write `birthday (age: U32): U32`
+birthday (age: Age): Age =
+    age + 1
+
+main () =
+    a: Age = 3
+    b: U32 = 42
+    assert_eq (birthday a) 4
+    assert_eq (birthday b) 43

@@ -1,0 +1,2 @@
+foo x =
+    println (x + 2u8)

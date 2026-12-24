@@ -1,0 +1,7 @@
+type OneOrTwo t =
+   | One t
+   | Two t t
+
+main () =
+    one_int = One 3
+    two_strings = Two "foo" "bar"

@@ -1,0 +1,4 @@
+// We need `can Print` to print, but you can ignore it for now
+foo2 (x: U8): Unit can Print =
+    x2: U8 = x
+    println (x2 : U8 + 2u8) : Unit

@@ -1,0 +1,17 @@
+type Shape =
+   | Rectangle U32 U32
+   | Triangle (base: U32) (height: U32)
+   | Point
+
+area shape =
+    match shape
+    | Rectangle ..r -> rectangle_area r
+    | Triangle ..t -> triangle_area t
+    | Point -> 0
+
+// This is overkill for this small example, but it can be helpful to split up
+// larger match expressions using this technique.
+triangle_area (t: Shape.Triangle) = t.base * t.height / 2
+
+// Each unnamed field is assigned a name starting from 0, counting up
+rectangle_area (r: Shape.Rectangle) = r.0 * r.1

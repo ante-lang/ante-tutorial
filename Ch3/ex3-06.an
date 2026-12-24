@@ -1,0 +1,15 @@
+type Pet =
+   | Dog (excitability: F64)
+   | Cat (ambivalence: F64)
+   with name: String, age: U8
+
+main () =
+    fido = Dog 0.95 "Fido" 2
+    sir_pawsington = Cat with
+        name = "Sir Pawsington, Esq. III"
+        ambivalence = 0.99
+        age = 7
+
+    // You can access `with` fields with `.` without matching first:
+    println fido.age
+    println sir_pawsington.name

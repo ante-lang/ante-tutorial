@@ -1,0 +1,26 @@
+// A shape is either a rectangle, triangle, or point
+type Shape =
+   // Names for each field (the two U32s) are optional
+   | Rectangle U32 U32
+   // But should be specified when non-obvious
+   | Triangle (base: U32) (height: U32)
+   | Point  // Variants do not even need to hold any data
+
+main () =
+    // We can construct values of a union type by calling the
+    // specific variant we want as a function:
+    square = Rectangle 5 5
+
+    // We can use named constructor syntax as well, but only
+    // on variants with named fields:
+    triangle = Triangle with base = 3, height = 4
+
+area shape =
+    // Since we don't know what variant `shape` is, we can't use field
+    // access to extract things like we can with structs. Instead, we
+    // have to match on the possible variants to extract each field.
+    // Pattern matching is covered in more detail in Chapter 4.
+    match shape
+    | Rectangle base width -> base * width
+    | Triangle base height -> base * height / 2
+    | Point -> 0

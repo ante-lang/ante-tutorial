@@ -1,0 +1,12 @@
+type Maybe t =
+   | None
+   | Some t
+
+type Person =
+    name: String
+    age: U8
+    job: Maybe String
+
+main () =
+    _ = Person "Jimothy" 32 None
+    _ = Person "Nicolette" 28 (Some "electrician")

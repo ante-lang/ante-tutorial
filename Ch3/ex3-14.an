@@ -1,0 +1,5 @@
+type MyType t (u: type) (e: effect) 'p =
+    obj: t
+    obj2: u
+    function: fn Unit -> Unit can e
+    temporary: ref 'p String

@@ -1,0 +1,9 @@
+// If we wanted, we could annotate id's type explicitly as
+// the following. Note that `t` can be any name as long as it starts with a lowercase character.
+id (x: t): t = x
+
+main () =
+    println (id 5)
+    println (id 42.7)
+    println (id true)
+    println (id ())
